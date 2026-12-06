@@ -98,9 +98,9 @@ const REAL_POSITIONS = {
   "9307750": { lat: 6.94165, lng: 79.84785 },  // Jag Vasant
   "9275983": { lat: 21.26985, lng: 59.55755 },  // Rose 25
   "9385037": { lat: 1.24943, lng: 103.90456 },  // Long Wind (stale)
-  "9460136": { lat: 35.14512, lng: 129.42926 },  // P.ALIKI
+  "9460136": { lat: 35.21456, lng: 129.41756 },  // P.ALIKI
   "9608867": { lat: 22.62149, lng: 69.89883 },  // Magic Victoria
-  "9982536": { lat: 52.41040, lng: 4.83634 },  // Nord Victor
+  "9982536": { lat: 52.41037, lng: 4.83639 },  // Nord Victor
   "9936549": { lat: 18.86116, lng: 72.49198 },  // Eco Oracle
   "9833735": { lat: -17.74267, lng: -151.39435 },  // Siena
   "9489027": { lat: 25.18782, lng: 56.36389 },  // Abu Dhabi III
@@ -115,8 +115,8 @@ const REAL_POSITIONS = {
   "9976927": { lat: 35.63899, lng: -9.60247 },  // Lebrethah
   "9903413": { lat: 24.21720, lng: 59.49741 },  // Karachi
   "9088536": { lat: 25.39266, lng: 56.60021 },  // Sea Bird (stale)
-  "9750050": { lat: -35.16184, lng: 21.05403 },  // Diligent Warrior
-  "9251585": { lat: 3.11692, lng: 104.88683 },  // Nature Heart
+  "9750050": { lat: -35.09559, lng: 22.11782 },  // Diligent Warrior
+  "9251585": { lat: 3.11697, lng: 104.88680 },  // Nature Heart
   "9254850": { lat: 25.14254, lng: 56.97027 },  // Camilla
   "1028762": { lat: 35.94706, lng: -14.15324 },  // Stoic Warrior
   "9315680": { lat: 6.10207, lng: 81.11125 },  // Pine Gas
@@ -127,7 +127,7 @@ const REAL_POSITIONS = {
   "9308766": { lat: 24.81530, lng: 56.54048 },  // Parimal (stale)
   "9410399": { lat: -6.21686, lng: -31.82212 },  // Serifos
   "9626285": { lat: 6.30595, lng: 93.79426 },  // GasLog Skagen
-  "9718777": { lat: 13.89708, lng: 72.66707 },  // Mahadah Silver
+  "9718777": { lat: 35.16186, lng: 129.53258 },  // Mahadah Silver
   "9593517": { lat: 25.89098, lng: 55.41337 },  // Safeen Prestige
   "9325049": { lat: 25.43716, lng: 55.29919 },  // Sonangol Namibe (stale)
   "9330563": { lat: 23.86899, lng: 60.19500 },  // Sanmar Herald
