@@ -91,16 +91,16 @@ const PARTICIPANTS = [
 ];
 
 // Real ship positions fetched from AIS data (myshiptracking.com)
-// Last updated: 2026-12-06
+// Last updated: 2026-12-07
 const REAL_POSITIONS = {
   "9785835": { lat: -23.03737, lng: 14.03252 },  // Monte Urbasa
   "9779848": { lat: 1.26075, lng: 103.91965 },  // Shaden (stale)
   "9307750": { lat: 6.94165, lng: 79.84785 },  // Jag Vasant
   "9275983": { lat: 21.26985, lng: 59.55755 },  // Rose 25
   "9385037": { lat: 1.24943, lng: 103.90456 },  // Long Wind (stale)
-  "9460136": { lat: 35.21456, lng: 129.41756 },  // P.ALIKI
+  "9460136": { lat: 35.15331, lng: 129.45023 },  // P.ALIKI
   "9608867": { lat: 22.62149, lng: 69.89883 },  // Magic Victoria
-  "9982536": { lat: 52.41037, lng: 4.83639 },  // Nord Victor
+  "9982536": { lat: 52.46614, lng: 4.61282 },  // Nord Victor
   "9936549": { lat: 18.86116, lng: 72.49198 },  // Eco Oracle
   "9833735": { lat: -17.74267, lng: -151.39435 },  // Siena
   "9489027": { lat: 25.18782, lng: 56.36389 },  // Abu Dhabi III
@@ -113,10 +113,10 @@ const REAL_POSITIONS = {
   "9284960": { lat: 24.70516, lng: 122.62938 },  // Ocean Lily
   "9933547": { lat: 5.43871, lng: 94.10434 },  // Advantage Victory
   "9976927": { lat: 35.63899, lng: -9.60247 },  // Lebrethah
-  "9903413": { lat: 24.21720, lng: 59.49741 },  // Karachi
+  "9903413": { lat: 24.73727, lng: 66.94804 },  // Karachi
   "9088536": { lat: 25.39266, lng: 56.60021 },  // Sea Bird (stale)
-  "9750050": { lat: -35.09559, lng: 22.11782 },  // Diligent Warrior
-  "9251585": { lat: 3.11697, lng: 104.88680 },  // Nature Heart
+  "9750050": { lat: -34.68546, lng: 24.18811 },  // Diligent Warrior
+  "9251585": { lat: 3.11713, lng: 104.88715 },  // Nature Heart
   "9254850": { lat: 25.14254, lng: 56.97027 },  // Camilla
   "1028762": { lat: 35.94706, lng: -14.15324 },  // Stoic Warrior
   "9315680": { lat: 6.10207, lng: 81.11125 },  // Pine Gas
