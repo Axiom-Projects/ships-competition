@@ -91,16 +91,16 @@ const PARTICIPANTS = [
 ];
 
 // Real ship positions fetched from AIS data (myshiptracking.com)
-// Last updated: 2026-12-07
+// Last updated: 2026-12-08
 const REAL_POSITIONS = {
   "9785835": { lat: -23.03737, lng: 14.03252 },  // Monte Urbasa
   "9779848": { lat: 1.26075, lng: 103.91965 },  // Shaden (stale)
   "9307750": { lat: 6.95454, lng: 79.85572 },  // Jag Vasant
   "9275983": { lat: 21.26985, lng: 59.55755 },  // Rose 25
   "9385037": { lat: 1.24943, lng: 103.90456 },  // Long Wind (stale)
-  "9460136": { lat: 35.15331, lng: 129.45023 },  // P.ALIKI
-  "9608867": { lat: 22.62149, lng: 69.89883 },  // Magic Victoria
-  "9982536": { lat: 51.58742, lng: 2.15362 },  // Nord Victor
+  "9460136": { lat: 34.94288, lng: 129.10514 },  // P.ALIKI
+  "9608867": { lat: 16.88672, lng: 70.98158 },  // Magic Victoria
+  "9982536": { lat: 50.24533, lng: -1.55128 },  // Nord Victor
   "9936549": { lat: 18.86116, lng: 72.49198 },  // Eco Oracle
   "9833735": { lat: -17.74267, lng: -151.39435 },  // Siena
   "9489027": { lat: 25.18782, lng: 56.36389 },  // Abu Dhabi III
@@ -116,13 +116,13 @@ const REAL_POSITIONS = {
   "9903413": { lat: 24.78707, lng: 66.98701 },  // Karachi
   "9088536": { lat: 25.39266, lng: 56.60021 },  // Sea Bird (stale)
   "9750050": { lat: -33.96070, lng: 26.08039 },  // Diligent Warrior
-  "9251585": { lat: 3.11688, lng: 104.88692 },  // Nature Heart
+  "9251585": { lat: 3.11757, lng: 104.88820 },  // Nature Heart
   "9254850": { lat: 25.14254, lng: 56.97027 },  // Camilla
   "1028762": { lat: 35.94706, lng: -14.15324 },  // Stoic Warrior
   "9315680": { lat: 6.10207, lng: 81.11125 },  // Pine Gas
   "9174361": { lat: 13.43055, lng: -16.56355 },  // Galaxy Gas (stale)
   "9832262": { lat: -33.73037, lng: 11.41759 },  // Front Shanghai
-  "9937103": { lat: 4.54383, lng: 92.88668 },  // Front Beauly
+  "9937103": { lat: 6.18671, lng: 95.29912 },  // Front Beauly
   "9493779": { lat: 25.25535, lng: 56.53135 },  // Smyrni
   "9308766": { lat: 24.81530, lng: 56.54048 },  // Parimal (stale)
   "9410399": { lat: -6.21686, lng: -31.82212 },  // Serifos
