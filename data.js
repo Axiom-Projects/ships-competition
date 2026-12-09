@@ -91,7 +91,7 @@ const PARTICIPANTS = [
 ];
 
 // Real ship positions fetched from AIS data (myshiptracking.com)
-// Last updated: 2026-12-08
+// Last updated: 2026-12-09
 const REAL_POSITIONS = {
   "9785835": { lat: -23.03737, lng: 14.03252 },  // Monte Urbasa
   "9779848": { lat: 1.26075, lng: 103.91965 },  // Shaden (stale)
@@ -99,8 +99,8 @@ const REAL_POSITIONS = {
   "9275983": { lat: 21.26985, lng: 59.55755 },  // Rose 25
   "9385037": { lat: 1.24943, lng: 103.90456 },  // Long Wind (stale)
   "9460136": { lat: 34.94288, lng: 129.10514 },  // P.ALIKI
-  "9608867": { lat: 16.88672, lng: 70.98158 },  // Magic Victoria
-  "9982536": { lat: 49.66458, lng: -4.74587 },  // Nord Victor
+  "9608867": { lat: 12.67029, lng: 73.46367 },  // Magic Victoria
+  "9982536": { lat: 49.28710, lng: -7.06359 },  // Nord Victor
   "9936549": { lat: 18.86116, lng: 72.49198 },  // Eco Oracle
   "9833735": { lat: -17.74267, lng: -151.39435 },  // Siena
   "9489027": { lat: 25.18782, lng: 56.36389 },  // Abu Dhabi III
@@ -116,17 +116,17 @@ const REAL_POSITIONS = {
   "9903413": { lat: 24.78707, lng: 66.98701 },  // Karachi
   "9088536": { lat: 25.39266, lng: 56.60021 },  // Sea Bird (stale)
   "9750050": { lat: -33.07437, lng: 30.57687 },  // Diligent Warrior
-  "9251585": { lat: 3.11693, lng: 104.88728 },  // Nature Heart
+  "9251585": { lat: 3.11695, lng: 104.88750 },  // Nature Heart
   "9254850": { lat: 25.14254, lng: 56.97027 },  // Camilla
   "1028762": { lat: 35.94706, lng: -14.15324 },  // Stoic Warrior
   "9315680": { lat: 6.10207, lng: 81.11125 },  // Pine Gas
   "9174361": { lat: 13.43055, lng: -16.56355 },  // Galaxy Gas (stale)
   "9832262": { lat: -33.73037, lng: 11.41759 },  // Front Shanghai
-  "9937103": { lat: 5.53918, lng: 97.53949 },  // Front Beauly
+  "9937103": { lat: 4.31478, lng: 99.30997 },  // Front Beauly
   "9493779": { lat: 25.25535, lng: 56.53135 },  // Smyrni
   "9308766": { lat: 24.81530, lng: 56.54048 },  // Parimal (stale)
   "9410399": { lat: -6.21686, lng: -31.82212 },  // Serifos
-  "9626285": { lat: 6.30595, lng: 93.79426 },  // GasLog Skagen
+  "9626285": { lat: 5.86345, lng: 80.27125 },  // GasLog Skagen
   "9718777": { lat: 35.16186, lng: 129.53258 },  // Mahadah Silver
   "9593517": { lat: 25.89098, lng: 55.41337 },  // Safeen Prestige
   "9325049": { lat: 25.43716, lng: 55.29919 },  // Sonangol Namibe (stale)
