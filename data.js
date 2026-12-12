@@ -110,19 +110,19 @@ const REAL_POSITIONS = {
   "9299563": { lat: 2.01840, lng: 104.68161 },  // North Star (stale)
   "1120510": { lat: 25.36848, lng: 55.37706 },  // Maria (stale)
   "9220940": { lat: 25.35089, lng: 56.47142 },  // Sands (stale)
-  "9284960": { lat: 24.70516, lng: 122.62938 },  // Ocean Lily
+  "9284960": { lat: 24.63934, lng: 122.68810 },  // Ocean Lily
   "9933547": { lat: 5.43871, lng: 94.10434 },  // Advantage Victory
   "9976927": { lat: 35.63899, lng: -9.60247 },  // Lebrethah
   "9903413": { lat: 24.26942, lng: 60.12531 },  // Karachi
   "9088536": { lat: 25.39266, lng: 56.60021 },  // Sea Bird (stale)
-  "9750050": { lat: -25.58864, lng: 47.86131 },  // Diligent Warrior
-  "9251585": { lat: 3.11718, lng: 104.88745 },  // Nature Heart
+  "9750050": { lat: -21.74527, lng: 51.70468 },  // Diligent Warrior
+  "9251585": { lat: 3.11703, lng: 104.88702 },  // Nature Heart
   "9254850": { lat: 25.14254, lng: 56.97027 },  // Camilla
   "1028762": { lat: 35.94706, lng: -14.15324 },  // Stoic Warrior
   "9315680": { lat: 6.10207, lng: 81.11125 },  // Pine Gas
   "9174361": { lat: 13.43055, lng: -16.56355 },  // Galaxy Gas (stale)
   "9832262": { lat: -33.73037, lng: 11.41759 },  // Front Shanghai
-  "9937103": { lat: 2.17410, lng: 102.14840 },  // Front Beauly
+  "9937103": { lat: 2.17364, lng: 102.14599 },  // Front Beauly
   "9493779": { lat: 25.25535, lng: 56.53135 },  // Smyrni
   "9308766": { lat: 24.81530, lng: 56.54048 },  // Parimal (stale)
   "9410399": { lat: -6.21686, lng: -31.82212 },  // Serifos
