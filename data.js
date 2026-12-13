@@ -116,17 +116,17 @@ const REAL_POSITIONS = {
   "9903413": { lat: 24.26942, lng: 60.12531 },  // Karachi
   "9088536": { lat: 25.39266, lng: 56.60021 },  // Sea Bird (stale)
   "9750050": { lat: -19.33697, lng: 54.06614 },  // Diligent Warrior
-  "9251585": { lat: 3.11715, lng: 104.88683 },  // Nature Heart
+  "9251585": { lat: 3.11715, lng: 104.88635 },  // Nature Heart
   "9254850": { lat: 25.14254, lng: 56.97027 },  // Camilla
-  "1028762": { lat: 20.53700, lng: -62.51879 },  // Stoic Warrior
+  "1028762": { lat: 17.35974, lng: -64.08191 },  // Stoic Warrior
   "9315680": { lat: 6.10207, lng: 81.11125 },  // Pine Gas
   "9174361": { lat: 13.43055, lng: -16.56355 },  // Galaxy Gas (stale)
   "9832262": { lat: -33.73037, lng: 11.41759 },  // Front Shanghai
-  "9937103": { lat: 1.69731, lng: 102.65363 },  // Front Beauly
+  "9937103": { lat: 1.29985, lng: 104.08551 },  // Front Beauly
   "9493779": { lat: 25.25535, lng: 56.53135 },  // Smyrni
   "9308766": { lat: 24.81530, lng: 56.54048 },  // Parimal (stale)
   "9410399": { lat: -6.21686, lng: -31.82212 },  // Serifos
-  "9626285": { lat: 5.92418, lng: 80.16539 },  // GasLog Skagen
+  "9626285": { lat: 22.63769, lng: 61.69369 },  // GasLog Skagen
   "9718777": { lat: 35.16186, lng: 129.53258 },  // Mahadah Silver
   "9593517": { lat: 25.89098, lng: 55.41337 },  // Safeen Prestige
   "9325049": { lat: 25.43716, lng: 55.29919 },  // Sonangol Namibe (stale)
