@@ -91,15 +91,15 @@ const PARTICIPANTS = [
 ];
 
 // Real ship positions fetched from AIS data (myshiptracking.com)
-// Last updated: 2026-12-17
+// Last updated: 2026-12-18
 const REAL_POSITIONS = {
-  "9785835": { lat: 17.60644, lng: -18.09139 },  // Monte Urbasa
+  "9785835": { lat: 17.88830, lng: -18.10327 },  // Monte Urbasa
   "9779848": { lat: 1.26075, lng: 103.91965 },  // Shaden (stale)
   "9307750": { lat: 6.95454, lng: 79.85572 },  // Jag Vasant
   "9275983": { lat: 21.26985, lng: 59.55755 },  // Rose 25
   "9385037": { lat: 1.24943, lng: 103.90456 },  // Long Wind (stale)
   "9460136": { lat: 34.99178, lng: 129.30515 },  // P.ALIKI
-  "9608867": { lat: -5.98114, lng: 105.92120 },  // Magic Victoria
+  "9608867": { lat: -5.98569, lng: 105.92064 },  // Magic Victoria
   "9982536": { lat: 49.28710, lng: -7.06359 },  // Nord Victor
   "9936549": { lat: 22.27886, lng: 68.49162 },  // Eco Oracle
   "9833735": { lat: 35.25629, lng: 129.82060 },  // Siena
@@ -110,16 +110,16 @@ const REAL_POSITIONS = {
   "9299563": { lat: 2.01840, lng: 104.68161 },  // North Star (stale)
   "1120510": { lat: 25.36848, lng: 55.37706 },  // Maria (stale)
   "9220940": { lat: 25.35089, lng: 56.47142 },  // Sands (stale)
-  "9284960": { lat: 1.78849, lng: 104.85784 },  // Ocean Lily
+  "9284960": { lat: 1.42633, lng: 104.46350 },  // Ocean Lily
   "9933547": { lat: -22.53664, lng: 52.23076 },  // Advantage Victory
   "9976927": { lat: 25.47801, lng: -79.48772 },  // Lebrethah
   "9903413": { lat: 25.17982, lng: 56.39500 },  // Karachi
   "9088536": { lat: 25.39266, lng: 56.60021 },  // Sea Bird (stale)
   "9750050": { lat: -19.33697, lng: 54.06614 },  // Diligent Warrior
-  "9251585": { lat: 3.11003, lng: 104.88610 },  // Nature Heart
+  "9251585": { lat: 3.11002, lng: 104.88582 },  // Nature Heart
   "9254850": { lat: 24.81717, lng: 56.54248 },  // Camilla
   "1028762": { lat: 15.88284, lng: -64.32563 },  // Stoic Warrior
-  "9315680": { lat: 18.85773, lng: 72.81820 },  // Pine Gas
+  "9315680": { lat: 18.97556, lng: 72.91497 },  // Pine Gas
   "9174361": { lat: 13.43055, lng: -16.56355 },  // Galaxy Gas (stale)
   "9832262": { lat: -23.62663, lng: -43.26372 },  // Front Shanghai
   "9937103": { lat: 6.38115, lng: 93.24815 },  // Front Beauly
