@@ -93,16 +93,16 @@ const PARTICIPANTS = [
 // Real ship positions fetched from AIS data (myshiptracking.com)
 // Last updated: 2026-12-21
 const REAL_POSITIONS = {
-  "9785835": { lat: 32.96754, lng: -15.23811 },  // Monte Urbasa
+  "9785835": { lat: 34.11356, lng: -13.84407 },  // Monte Urbasa
   "9779848": { lat: 1.26075, lng: 103.91965 },  // Shaden (stale)
   "9307750": { lat: 6.95454, lng: 79.85572 },  // Jag Vasant
   "9275983": { lat: 21.26985, lng: 59.55755 },  // Rose 25
   "9385037": { lat: 1.24943, lng: 103.90456 },  // Long Wind (stale)
   "9460136": { lat: 35.05889, lng: 128.99725 },  // P.ALIKI
-  "9608867": { lat: -5.98051, lng: 105.92379 },  // Magic Victoria
+  "9608867": { lat: -5.97856, lng: 105.92406 },  // Magic Victoria
   "9982536": { lat: 49.28710, lng: -7.06359 },  // Nord Victor
   "9936549": { lat: 22.53473, lng: 69.60654 },  // Eco Oracle
-  "9833735": { lat: 35.16148, lng: 129.60608 },  // Siena
+  "9833735": { lat: 35.17805, lng: 129.63527 },  // Siena
   "9489027": { lat: 25.18782, lng: 56.36389 },  // Abu Dhabi III
   "1137745": { lat: 25.83377, lng: 55.33311 },  // Spade (stale)
   "9262912": { lat: 24.70435, lng: 56.66190 },  // Auroura (stale)
@@ -110,12 +110,12 @@ const REAL_POSITIONS = {
   "9299563": { lat: 2.01840, lng: 104.68161 },  // North Star (stale)
   "1120510": { lat: 25.36848, lng: 55.37706 },  // Maria (stale)
   "9220940": { lat: 25.35089, lng: 56.47142 },  // Sands (stale)
-  "9284960": { lat: 4.98175, lng: 98.57086 },  // Ocean Lily
+  "9284960": { lat: 5.84263, lng: 96.52308 },  // Ocean Lily
   "9933547": { lat: -22.53664, lng: 52.23076 },  // Advantage Victory
-  "9976927": { lat: 29.74360, lng: -93.87125 },  // Lebrethah
+  "9976927": { lat: 29.14386, lng: -93.64374 },  // Lebrethah
   "9903413": { lat: 24.78954, lng: 66.98599 },  // Karachi
   "9088536": { lat: 25.39266, lng: 56.60021 },  // Sea Bird (stale)
-  "9750050": { lat: -19.33697, lng: 54.06614 },  // Diligent Warrior
+  "9750050": { lat: 5.31777, lng: 93.45568 },  // Diligent Warrior
   "9251585": { lat: 3.11012, lng: 104.88552 },  // Nature Heart
   "9254850": { lat: 24.81717, lng: 56.54248 },  // Camilla
   "1028762": { lat: 15.88284, lng: -64.32563 },  // Stoic Warrior
@@ -125,7 +125,7 @@ const REAL_POSITIONS = {
   "9937103": { lat: 6.38115, lng: 93.24815 },  // Front Beauly
   "9493779": { lat: 13.79476, lng: 68.56640 },  // Smyrni
   "9308766": { lat: 24.81530, lng: 56.54048 },  // Parimal (stale)
-  "9410399": { lat: -35.09915, lng: 21.60307 },  // Serifos
+  "9410399": { lat: -24.00042, lng: 52.89570 },  // Serifos
   "9626285": { lat: 22.63769, lng: 61.69369 },  // GasLog Skagen
   "9718777": { lat: 22.71914, lng: 69.97215 },  // Mahadah Silver
   "9593517": { lat: 25.89098, lng: 55.41337 },  // Safeen Prestige
