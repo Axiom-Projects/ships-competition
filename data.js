@@ -93,16 +93,16 @@ const PARTICIPANTS = [
 // Real ship positions fetched from AIS data (myshiptracking.com)
 // Last updated: 2026-12-23
 const REAL_POSITIONS = {
-  "9785835": { lat: 37.94659, lng: -8.88785 },  // Monte Urbasa
+  "9785835": { lat: 37.94661, lng: -8.88785 },  // Monte Urbasa
   "9779848": { lat: 1.26075, lng: 103.91965 },  // Shaden (stale)
   "9307750": { lat: 6.95454, lng: 79.85572 },  // Jag Vasant
   "9275983": { lat: 21.26985, lng: 59.55755 },  // Rose 25
   "9385037": { lat: 1.24943, lng: 103.90456 },  // Long Wind (stale)
   "9460136": { lat: 35.05888, lng: 128.99723 },  // P.ALIKI
-  "9608867": { lat: -5.98167, lng: 105.92341 },  // Magic Victoria
+  "9608867": { lat: -5.98188, lng: 105.92376 },  // Magic Victoria
   "9982536": { lat: 41.27760, lng: -72.91214 },  // Nord Victor
   "9936549": { lat: 18.97657, lng: 70.16715 },  // Eco Oracle
-  "9833735": { lat: 35.40743, lng: 129.45459 },  // Siena
+  "9833735": { lat: 35.40461, lng: 129.45148 },  // Siena
   "9489027": { lat: 25.18782, lng: 56.36389 },  // Abu Dhabi III
   "1137745": { lat: 25.83377, lng: 55.33311 },  // Spade (stale)
   "9262912": { lat: 24.70435, lng: 56.66190 },  // Auroura (stale)
@@ -111,17 +111,17 @@ const REAL_POSITIONS = {
   "1120510": { lat: 25.36848, lng: 55.37706 },  // Maria (stale)
   "9220940": { lat: 25.35089, lng: 56.47142 },  // Sands (stale)
   "9284960": { lat: 6.06661, lng: 93.24156 },  // Ocean Lily
-  "9933547": { lat: -30.20280, lng: 14.81017 },  // Advantage Victory
+  "9933547": { lat: -29.07393, lng: 14.17952 },  // Advantage Victory
   "9976927": { lat: 29.14386, lng: -93.64374 },  // Lebrethah
   "9903413": { lat: 24.78954, lng: 66.98599 },  // Karachi
   "9088536": { lat: 25.39266, lng: 56.60021 },  // Sea Bird (stale)
-  "9750050": { lat: 1.84171, lng: 102.34464 },  // Diligent Warrior
+  "9750050": { lat: 1.33381, lng: 103.23956 },  // Diligent Warrior
   "9251585": { lat: 3.10973, lng: 104.88558 },  // Nature Heart
   "9254850": { lat: 24.81717, lng: 56.54248 },  // Camilla
   "1028762": { lat: 15.88284, lng: -64.32563 },  // Stoic Warrior
   "9315680": { lat: 19.59657, lng: 69.40232 },  // Pine Gas
   "9174361": { lat: 13.43055, lng: -16.56355 },  // Galaxy Gas (stale)
-  "9832262": { lat: -19.43257, lng: -38.60215 },  // Front Shanghai
+  "9832262": { lat: -15.53457, lng: -35.57970 },  // Front Shanghai
   "9937103": { lat: 6.38115, lng: 93.24815 },  // Front Beauly
   "9493779": { lat: 5.71367, lng: 81.46489 },  // Smyrni
   "9308766": { lat: 24.81530, lng: 56.54048 },  // Parimal (stale)
