@@ -93,16 +93,16 @@ const PARTICIPANTS = [
 // Real ship positions fetched from AIS data (myshiptracking.com)
 // Last updated: 2026-12-24
 const REAL_POSITIONS = {
-  "9785835": { lat: 36.59433, lng: -9.44497 },  // Monte Urbasa
+  "9785835": { lat: 36.18308, lng: -7.97781 },  // Monte Urbasa
   "9779848": { lat: 1.26075, lng: 103.91965 },  // Shaden (stale)
   "9307750": { lat: 6.95454, lng: 79.85572 },  // Jag Vasant
   "9275983": { lat: 21.26985, lng: 59.55755 },  // Rose 25
   "9385037": { lat: 1.24943, lng: 103.90456 },  // Long Wind (stale)
   "9460136": { lat: 35.05888, lng: 128.99723 },  // P.ALIKI
-  "9608867": { lat: -5.98447, lng: 105.92395 },  // Magic Victoria
+  "9608867": { lat: -5.98161, lng: 105.92309 },  // Magic Victoria
   "9982536": { lat: 41.27760, lng: -72.91214 },  // Nord Victor
-  "9936549": { lat: 8.53165, lng: 76.06204 },  // Eco Oracle
-  "9833735": { lat: 35.40750, lng: 129.45463 },  // Siena
+  "9936549": { lat: 7.88915, lng: 77.58809 },  // Eco Oracle
+  "9833735": { lat: 35.40603, lng: 129.45664 },  // Siena
   "9489027": { lat: 25.18782, lng: 56.36389 },  // Abu Dhabi III
   "1137745": { lat: 25.83377, lng: 55.33311 },  // Spade (stale)
   "9262912": { lat: 24.70435, lng: 56.66190 },  // Auroura (stale)
@@ -110,12 +110,12 @@ const REAL_POSITIONS = {
   "9299563": { lat: 2.01840, lng: 104.68161 },  // North Star (stale)
   "1120510": { lat: 25.36848, lng: 55.37706 },  // Maria (stale)
   "9220940": { lat: 25.35089, lng: 56.47142 },  // Sands (stale)
-  "9284960": { lat: 5.82948, lng: 80.89189 },  // Ocean Lily
-  "9933547": { lat: -26.43353, lng: 13.95315 },  // Advantage Victory
+  "9284960": { lat: 5.87721, lng: 79.92678 },  // Ocean Lily
+  "9933547": { lat: -25.02965, lng: 13.85459 },  // Advantage Victory
   "9976927": { lat: 29.14386, lng: -93.64374 },  // Lebrethah
   "9903413": { lat: 24.78954, lng: 66.98599 },  // Karachi
   "9088536": { lat: 25.39266, lng: 56.60021 },  // Sea Bird (stale)
-  "9750050": { lat: 1.28000, lng: 104.01964 },  // Diligent Warrior
+  "9750050": { lat: 1.27907, lng: 104.01425 },  // Diligent Warrior
   "9251585": { lat: 3.10973, lng: 104.88558 },  // Nature Heart
   "9254850": { lat: 24.81717, lng: 56.54248 },  // Camilla
   "1028762": { lat: 15.88284, lng: -64.32563 },  // Stoic Warrior
