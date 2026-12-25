@@ -93,16 +93,16 @@ const PARTICIPANTS = [
 // Real ship positions fetched from AIS data (myshiptracking.com)
 // Last updated: 2026-12-25
 const REAL_POSITIONS = {
-  "9785835": { lat: 36.19581, lng: -3.49798 },  // Monte Urbasa
+  "9785835": { lat: 36.42667, lng: -1.34824 },  // Monte Urbasa
   "9779848": { lat: 1.26075, lng: 103.91965 },  // Shaden (stale)
   "9307750": { lat: 6.95454, lng: 79.85572 },  // Jag Vasant
   "9275983": { lat: 21.26985, lng: 59.55755 },  // Rose 25
   "9385037": { lat: 1.24943, lng: 103.90456 },  // Long Wind (stale)
   "9460136": { lat: 6.41930, lng: 95.86160 },  // P.ALIKI
-  "9608867": { lat: -5.98665, lng: 105.92149 },  // Magic Victoria
+  "9608867": { lat: -5.98162, lng: 105.92318 },  // Magic Victoria
   "9982536": { lat: 41.27760, lng: -72.91214 },  // Nord Victor
-  "9936549": { lat: 8.75479, lng: 78.22037 },  // Eco Oracle
-  "9833735": { lat: 35.40711, lng: 129.45620 },  // Siena
+  "9936549": { lat: 8.75479, lng: 78.22041 },  // Eco Oracle
+  "9833735": { lat: 35.40791, lng: 129.45546 },  // Siena
   "9489027": { lat: 25.18782, lng: 56.36389 },  // Abu Dhabi III
   "1137745": { lat: 25.83377, lng: 55.33311 },  // Spade (stale)
   "9262912": { lat: 24.70435, lng: 56.66190 },  // Auroura (stale)
@@ -110,15 +110,15 @@ const REAL_POSITIONS = {
   "9299563": { lat: 2.01840, lng: 104.68161 },  // North Star (stale)
   "1120510": { lat: 25.36848, lng: 55.37706 },  // Maria (stale)
   "9220940": { lat: 25.35089, lng: 56.47142 },  // Sands (stale)
-  "9284960": { lat: 7.89941, lng: 76.59034 },  // Ocean Lily
+  "9284960": { lat: 8.14308, lng: 76.43921 },  // Ocean Lily
   "9933547": { lat: -22.86939, lng: 14.46194 },  // Advantage Victory
-  "9976927": { lat: 19.98403, lng: -70.52766 },  // Lebrethah
+  "9976927": { lat: 17.66256, lng: -67.67848 },  // Lebrethah
   "9903413": { lat: 24.78954, lng: 66.98599 },  // Karachi
   "9088536": { lat: 25.39266, lng: 56.60021 },  // Sea Bird (stale)
   "9750050": { lat: 2.57556, lng: 105.03864 },  // Diligent Warrior
   "9251585": { lat: 3.10973, lng: 104.88558 },  // Nature Heart
   "9254850": { lat: 24.81717, lng: 56.54248 },  // Camilla
-  "1028762": { lat: 15.88284, lng: -64.32563 },  // Stoic Warrior
+  "1028762": { lat: 12.88084, lng: -66.03065 },  // Stoic Warrior
   "9315680": { lat: 19.59657, lng: 69.40232 },  // Pine Gas
   "9174361": { lat: 13.43055, lng: -16.56355 },  // Galaxy Gas (stale)
   "9832262": { lat: -15.53457, lng: -35.57970 },  // Front Shanghai
