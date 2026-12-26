@@ -93,16 +93,16 @@ const PARTICIPANTS = [
 // Real ship positions fetched from AIS data (myshiptracking.com)
 // Last updated: 2026-12-26
 const REAL_POSITIONS = {
-  "9785835": { lat: 37.04094, lng: 1.14743 },  // Monte Urbasa
+  "9785835": { lat: 37.29712, lng: 2.27081 },  // Monte Urbasa
   "9779848": { lat: 1.26075, lng: 103.91965 },  // Shaden (stale)
   "9307750": { lat: 6.95454, lng: 79.85572 },  // Jag Vasant
   "9275983": { lat: 21.26985, lng: 59.55755 },  // Rose 25
   "9385037": { lat: 1.24943, lng: 103.90456 },  // Long Wind (stale)
   "9460136": { lat: 3.80902, lng: 99.90665 },  // P.ALIKI
-  "9608867": { lat: -5.98186, lng: 105.92364 },  // Magic Victoria
-  "9982536": { lat: 41.26094, lng: -71.79565 },  // Nord Victor
-  "9936549": { lat: 8.75479, lng: 78.22041 },  // Eco Oracle
-  "9833735": { lat: 35.40662, lng: 129.45464 },  // Siena
+  "9608867": { lat: -5.98525, lng: 105.92300 },  // Magic Victoria
+  "9982536": { lat: 41.35419, lng: -71.42481 },  // Nord Victor
+  "9936549": { lat: 8.75479, lng: 78.22038 },  // Eco Oracle
+  "9833735": { lat: 35.40779, lng: 129.45422 },  // Siena
   "9489027": { lat: 25.18782, lng: 56.36389 },  // Abu Dhabi III
   "1137745": { lat: 25.83377, lng: 55.33311 },  // Spade (stale)
   "9262912": { lat: 24.70435, lng: 56.66190 },  // Auroura (stale)
@@ -111,8 +111,8 @@ const REAL_POSITIONS = {
   "1120510": { lat: 25.36848, lng: 55.37706 },  // Maria (stale)
   "9220940": { lat: 25.35089, lng: 56.47142 },  // Sands (stale)
   "9284960": { lat: 8.14308, lng: 76.43921 },  // Ocean Lily
-  "9933547": { lat: -22.86939, lng: 14.46194 },  // Advantage Victory
-  "9976927": { lat: 17.66256, lng: -67.67848 },  // Lebrethah
+  "9933547": { lat: -22.86663, lng: 14.46350 },  // Advantage Victory
+  "9976927": { lat: 14.95303, lng: -63.56009 },  // Lebrethah
   "9903413": { lat: 24.78954, lng: 66.98599 },  // Karachi
   "9088536": { lat: 25.39266, lng: 56.60021 },  // Sea Bird (stale)
   "9750050": { lat: 2.57556, lng: 105.03864 },  // Diligent Warrior
@@ -123,7 +123,7 @@ const REAL_POSITIONS = {
   "9174361": { lat: 13.43055, lng: -16.56355 },  // Galaxy Gas (stale)
   "9832262": { lat: -15.53457, lng: -35.57970 },  // Front Shanghai
   "9937103": { lat: 6.38115, lng: 93.24815 },  // Front Beauly
-  "9493779": { lat: 6.28296, lng: 95.71847 },  // Smyrni
+  "9493779": { lat: 6.25314, lng: 95.94871 },  // Smyrni
   "9308766": { lat: 24.81530, lng: 56.54048 },  // Parimal (stale)
   "9410399": { lat: -20.59313, lng: 58.95679 },  // Serifos
   "9626285": { lat: 22.63769, lng: 61.69369 },  // GasLog Skagen
