@@ -93,16 +93,16 @@ const PARTICIPANTS = [
 // Real ship positions fetched from AIS data (myshiptracking.com)
 // Last updated: 2026-12-26
 const REAL_POSITIONS = {
-  "9785835": { lat: 37.29712, lng: 2.27081 },  // Monte Urbasa
+  "9785835": { lat: 37.68706, lng: 4.89598 },  // Monte Urbasa
   "9779848": { lat: 1.26075, lng: 103.91965 },  // Shaden (stale)
   "9307750": { lat: 6.95454, lng: 79.85572 },  // Jag Vasant
   "9275983": { lat: 21.26985, lng: 59.55755 },  // Rose 25
   "9385037": { lat: 1.24943, lng: 103.90456 },  // Long Wind (stale)
-  "9460136": { lat: 2.15253, lng: 101.92966 },  // P.ALIKI
-  "9608867": { lat: -5.98282, lng: 105.92294 },  // Magic Victoria
-  "9982536": { lat: 41.35419, lng: -71.42481 },  // Nord Victor
-  "9936549": { lat: 8.75479, lng: 78.22038 },  // Eco Oracle
-  "9833735": { lat: 35.40746, lng: 129.45293 },  // Siena
+  "9460136": { lat: 1.75270, lng: 102.53733 },  // P.ALIKI
+  "9608867": { lat: -5.98172, lng: 105.92285 },  // Magic Victoria
+  "9982536": { lat: 40.46317, lng: -73.68573 },  // Nord Victor
+  "9936549": { lat: 8.16175, lng: 78.31794 },  // Eco Oracle
+  "9833735": { lat: 35.40728, lng: 129.45348 },  // Siena
   "9489027": { lat: 25.18782, lng: 56.36389 },  // Abu Dhabi III
   "1137745": { lat: 25.83377, lng: 55.33311 },  // Spade (stale)
   "9262912": { lat: 24.70435, lng: 56.66190 },  // Auroura (stale)
@@ -111,8 +111,8 @@ const REAL_POSITIONS = {
   "1120510": { lat: 25.36848, lng: 55.37706 },  // Maria (stale)
   "9220940": { lat: 25.35089, lng: 56.47142 },  // Sands (stale)
   "9284960": { lat: 13.35309, lng: 73.07256 },  // Ocean Lily
-  "9933547": { lat: -22.48396, lng: 13.27565 },  // Advantage Victory
-  "9976927": { lat: 14.01959, lng: -61.90804 },  // Lebrethah
+  "9933547": { lat: -22.10208, lng: 12.06219 },  // Advantage Victory
+  "9976927": { lat: 13.39416, lng: -60.75118 },  // Lebrethah
   "9903413": { lat: 24.78954, lng: 66.98599 },  // Karachi
   "9088536": { lat: 25.39266, lng: 56.60021 },  // Sea Bird (stale)
   "9750050": { lat: 2.57556, lng: 105.03864 },  // Diligent Warrior
