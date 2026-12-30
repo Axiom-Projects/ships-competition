@@ -93,16 +93,16 @@ const PARTICIPANTS = [
 // Real ship positions fetched from AIS data (myshiptracking.com)
 // Last updated: 2026-12-30
 const REAL_POSITIONS = {
-  "9785835": { lat: 45.61819, lng: 13.62949 },  // Monte Urbasa
+  "9785835": { lat: 45.61129, lng: 13.77892 },  // Monte Urbasa
   "9779848": { lat: 1.26075, lng: 103.91965 },  // Shaden (stale)
   "9307750": { lat: 6.95454, lng: 79.85572 },  // Jag Vasant
   "9275983": { lat: 21.26985, lng: 59.55755 },  // Rose 25
   "9385037": { lat: 1.24943, lng: 103.90456 },  // Long Wind (stale)
-  "9460136": { lat: 1.28384, lng: 103.73215 },  // P.ALIKI
-  "9608867": { lat: -5.98191, lng: 105.92347 },  // Magic Victoria
+  "9460136": { lat: 1.22386, lng: 103.88549 },  // P.ALIKI
+  "9608867": { lat: -5.98156, lng: 105.92330 },  // Magic Victoria
   "9982536": { lat: 40.13282, lng: -73.50249 },  // Nord Victor
   "9936549": { lat: 8.16175, lng: 78.31794 },  // Eco Oracle
-  "9833735": { lat: 34.33392, lng: 128.30946 },  // Siena
+  "9833735": { lat: 34.75012, lng: 127.77911 },  // Siena
   "9489027": { lat: 25.18782, lng: 56.36389 },  // Abu Dhabi III
   "1137745": { lat: 25.83377, lng: 55.33311 },  // Spade (stale)
   "9262912": { lat: 24.70435, lng: 56.66190 },  // Auroura (stale)
@@ -119,7 +119,7 @@ const REAL_POSITIONS = {
   "9251585": { lat: 3.10092, lng: 104.88348 },  // Nature Heart
   "9254850": { lat: 24.81717, lng: 56.54248 },  // Camilla
   "1028762": { lat: 12.89083, lng: -65.96336 },  // Stoic Warrior
-  "9315680": { lat: 19.18753, lng: 72.49987 },  // Pine Gas
+  "9315680": { lat: 19.18349, lng: 72.49897 },  // Pine Gas
   "9174361": { lat: 13.43055, lng: -16.56355 },  // Galaxy Gas (stale)
   "9832262": { lat: 14.32406, lng: -21.04716 },  // Front Shanghai
   "9937103": { lat: 24.53388, lng: 56.76760 },  // Front Beauly
